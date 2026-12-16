@@ -10,7 +10,7 @@ your own machine without sending your data to a third party.
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**claude-3d-animator**](https://github.com/usmanmahfooz/claude-3d-animator) | A Claude skill that turns Claude into a 3D animator. It writes, renders and scores 3D videos in plain C++, with 16 animation styles and no Blender. | C++, Python, ffmpeg |
+| [**claude-3d-animator**](https://github.com/usmanmahfooz/claude-3d-animator) | A Claude skill that turns Claude into a 3D animator. It writes, renders and scores 3D videos in plain C++, with 30 animation styles (cel shading, claymation, watercolour, pixel art, low-poly, LiDAR and more) and no Blender. | C++, Python, ffmpeg |
 | [**VoiceForge**](https://github.com/usmanmahfooz/VoiceForge) | A local-first AI text-to-speech studio with a voice library, consent-based voice cloning, background music and batch export. | Python, FastAPI, Pocket TTS |
 | [**ClearCut**](https://github.com/usmanmahfooz/ClearCut) | A self-hosted AI background remover and image resizer that exports transparent PNGs at full resolution on the CPU. | Python, FastAPI, ONNX Runtime |
 
