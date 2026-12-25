@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/portfolio-banner.jpg" alt="Usman Ghani, UsmanWithAi: open-source local-first AI tools for speech, images and code-driven video" width="100%">
+  <img src="assets/portfolio-banner.gif" alt="Animated Usman Ghani portfolio banner: floating 3D badges for Claude 3D Animator, VoiceForge and ClearCut" width="100%">
 </p>
 
 # Usman Ghani | UsmanWithAi
@@ -49,6 +49,8 @@ Three projects, one idea: practical AI tools that run on your own hardware.
 ### Project discovery
 
 Claude 3D Animator is listed on [24fps](https://24fps.dev/skills), [Skills Depository](https://skillsdepository.com/skills/gh-usmanmahfooz-claude-3d-animator/) and [Young Tries AI](https://www.youngtriesai.com/en/issues/2026-12-22/).
+
+*Claude is an Anthropic product; Claude 3D Animator is an independent community skill.*
 
 ## What I build with
 
