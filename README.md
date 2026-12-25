@@ -1,44 +1,68 @@
-<img src="assets/banner.png" alt="Usman Ghani: AI engineer building AI agents, SaaS products and automation systems with Python, Node.js and AI APIs" width="100%">
+<p align="center">
+  <img src="assets/portfolio-banner.jpg" alt="Usman Ghani, UsmanWithAi: open-source local-first AI tools for speech, images and code-driven video" width="100%">
+</p>
 
 # Usman Ghani | UsmanWithAi
 
-**Open-source, local-first AI tools for speech, image and video.**
+I build **open-source, local-first AI tools** for creators and developers, with a focus on text-to-speech, image processing and code-driven 3D animation. I also build AI agents, SaaS products and automation systems using Python, C++, Node.js and AI APIs.
 
-## About me
-
-I build **local-first AI tools, AI agents, SaaS products and automation systems** with Python, C++, Node.js, FastAPI and AI APIs. I share the process on YouTube as **UsmanWithAi**. My open-source projects focus on self-hosted text-to-speech, image processing and code-driven 3D animation: tools you can run on your own hardware.
+<p align="left">
+  <a href="https://www.youtube.com/@UsmanWith-Ai"><img alt="YouTube: UsmanWithAi" src="https://img.shields.io/badge/YouTube-UsmanWithAi-ef4444?style=flat-square&logo=youtube&logoColor=white"></a>
+  <a href="https://tts.septorch.tech/"><img alt="Website: TTS studio" src="https://img.shields.io/badge/Website-TTS_Studio-0f766e?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://github.com/usmanmahfooz?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github&logoColor=white"></a>
+</p>
 
 ## Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**claude-3d-animator**](https://github.com/usmanmahfooz/claude-3d-animator) | A Claude skill that turns Claude into a 3D animator. It writes, renders and scores 3D videos in plain C++, with 30 animation styles (cel shading, claymation, watercolour, pixel art, low-poly, LiDAR and more) and no Blender. | C++, Python, ffmpeg |
-| [**VoiceForge**](https://github.com/usmanmahfooz/VoiceForge) | A local-first AI text-to-speech studio with a voice library, consent-based voice cloning, background music and batch export. | Python, FastAPI, Pocket TTS |
-| [**ClearCut**](https://github.com/usmanmahfooz/ClearCut) | A self-hosted AI background remover and image resizer that exports transparent PNGs at full resolution on the CPU. | Python, FastAPI, ONNX Runtime |
+Three projects, one idea: practical AI tools that run on your own hardware.
 
-## Tech stack
+<table>
+  <tr>
+    <td width="35%" valign="top"><a href="https://github.com/usmanmahfooz/claude-3d-animator"><img src="https://raw.githubusercontent.com/usmanmahfooz/claude-3d-animator/main/docs/banner.jpg" alt="Claude 3D Animator: code-driven C++ 3D animation without Blender" width="100%"></a></td>
+    <td valign="top">
+      <strong><a href="https://github.com/usmanmahfooz/claude-3d-animator">01 · Claude 3D Animator</a></strong><br>
+      Create 3D films, Shorts and motion graphics in plain C++ with Claude. Includes 30 animation styles, procedural rendering, camera work and sound. No Blender or game engine required.<br><br>
+      <code>C++20</code> <code>FFmpeg</code> <code>Python</code> <code>Claude Skills</code><br><br>
+      <a href="https://github.com/usmanmahfooz/claude-3d-animator">View project &amp; demo</a> · <a href="https://github.com/usmanmahfooz/claude-3d-animator/raw/refs/heads/main/docs/claude-3d-animator-v0.1.0.zip">Download skill ZIP</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="35%" valign="top"><a href="https://github.com/usmanmahfooz/VoiceForge"><img src="https://raw.githubusercontent.com/usmanmahfooz/VoiceForge/main/docs/banner.png" alt="VoiceForge: local AI text-to-speech and audio generation studio" width="100%"></a></td>
+    <td valign="top">
+      <strong><a href="https://github.com/usmanmahfooz/VoiceForge">02 · VoiceForge</a></strong><br>
+      A browser-based, local-first text-to-speech studio powered by Pocket TTS. Generate speech, manage voices, batch-export audio and use consent-based voice cloning when supported.<br><br>
+      <code>Python</code> <code>FastAPI</code> <code>Pocket TTS</code><br><br>
+      <a href="https://github.com/usmanmahfooz/VoiceForge">View project</a> · <a href="https://github.com/usmanmahfooz/VoiceForge#studio-demo">Studio demo</a> · <a href="https://github.com/usmanmahfooz/VoiceForge/raw/refs/heads/main/docs/voiceforge-demo.mp3">Listen to sample</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="35%" valign="top"><a href="https://github.com/usmanmahfooz/ClearCut"><img src="https://raw.githubusercontent.com/usmanmahfooz/ClearCut/main/docs/banner.png" alt="ClearCut: self-hosted AI background removal and image resizing" width="100%"></a></td>
+    <td valign="top">
+      <strong><a href="https://github.com/usmanmahfooz/ClearCut">03 · ClearCut</a></strong><br>
+      Remove image backgrounds and resize images locally. Get full-resolution transparent PNGs with CPU inference; no dedicated GPU or cloud API is required.<br><br>
+      <code>FastAPI</code> <code>ONNX Runtime</code> <code>RMBG-1.4</code> <code>Docker</code><br><br>
+      <a href="https://github.com/usmanmahfooz/ClearCut">View project</a> · <a href="https://github.com/usmanmahfooz/ClearCut/blob/main/docs/clearcut-before-after.jpg">Before &amp; after demo</a>
+    </td>
+  </tr>
+</table>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX%20Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+### Project discovery
 
-## What I work on
+Claude 3D Animator is listed on [24fps](https://24fps.dev/skills), [Skills Depository](https://skillsdepository.com/skills/gh-usmanmahfooz-claude-3d-animator/) and [Young Tries AI](https://www.youngtriesai.com/en/issues/2026-12-22/).
 
-- **AI agents and automation:** multi-step agents and workflow automation with AI APIs and n8n
-- **SaaS products:** full-stack apps from backend to deployment
-- **Local-first AI tools:** speech, image and video tools that run on your own hardware
-- **AI video:** 3D animation and motion graphics written in code
+## What I build with
 
-## Connect
+| Area | Tools |
+| --- | --- |
+| Local AI & inference | Python, FastAPI, Pocket TTS, ONNX Runtime |
+| Generative video & motion | C++20, FFmpeg, Claude Skills |
+| Web & product development | Node.js, TypeScript, JavaScript |
+| Workflows & deployment | n8n, Docker, AI APIs |
 
-[![YouTube](https://img.shields.io/badge/YouTube-@UsmanWith--Ai-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@UsmanWith-Ai)
-[![Website](https://img.shields.io/badge/Website-tts.septorch.tech-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tts.septorch.tech/)
-[![GitHub](https://img.shields.io/badge/GitHub-usmanmahfooz-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/usmanmahfooz)
+I'm interested in making AI useful without adding unnecessary dependencies or sending users' data to third-party services.
+
+## Let's connect
+
+I share my builds, experiments and AI workflows on [YouTube as UsmanWithAi](https://www.youtube.com/@UsmanWith-Ai). If a project is useful to you, explore the source, open an issue or give it a star.
+
+**Build locally. Create freely.**
