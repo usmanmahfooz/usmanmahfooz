@@ -1,12 +1,14 @@
 <img src="assets/banner.png" alt="Usman Ghani: AI engineer building AI agents, SaaS products and automation systems with Python, Node.js and AI APIs" width="100%">
 
-### About me
+# Usman Ghani | UsmanWithAi
 
-I build **AI agents, SaaS products and automation systems** with Python, Node.js and AI APIs, and I share the
-process on YouTube as **UsmanWithAi**. My open-source work is local-first and self-hostable: AI tools you can run on
-your own machine without sending your data to a third party.
+**Open-source, local-first AI tools for speech, image and video.**
 
-### Featured projects
+## About me
+
+I build **local-first AI tools, AI agents, SaaS products and automation systems** with Python, C++, Node.js, FastAPI and AI APIs. I share the process on YouTube as **UsmanWithAi**. My open-source projects focus on self-hosted text-to-speech, image processing and code-driven 3D animation: tools you can run on your own hardware.
+
+## Featured projects
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -14,7 +16,7 @@ your own machine without sending your data to a third party.
 | [**VoiceForge**](https://github.com/usmanmahfooz/VoiceForge) | A local-first AI text-to-speech studio with a voice library, consent-based voice cloning, background music and batch export. | Python, FastAPI, Pocket TTS |
 | [**ClearCut**](https://github.com/usmanmahfooz/ClearCut) | A self-hosted AI background remover and image resizer that exports transparent PNGs at full resolution on the CPU. | Python, FastAPI, ONNX Runtime |
 
-### Tech stack
+## Tech stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -28,14 +30,14 @@ your own machine without sending your data to a third party.
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 
-### What I work on
+## What I work on
 
 - **AI agents and automation:** multi-step agents and workflow automation with AI APIs and n8n
 - **SaaS products:** full-stack apps from backend to deployment
 - **Local-first AI tools:** speech, image and video tools that run on your own hardware
 - **AI video:** 3D animation and motion graphics written in code
 
-### Connect
+## Connect
 
 [![YouTube](https://img.shields.io/badge/YouTube-@UsmanWith--Ai-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@UsmanWith-Ai)
 [![Website](https://img.shields.io/badge/Website-tts.septorch.tech-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tts.septorch.tech/)
