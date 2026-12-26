@@ -21,9 +21,9 @@ Three projects, one idea: practical AI tools that run on your own hardware.
     <td width="35%" valign="top"><a href="https://github.com/usmanmahfooz/claude-3d-animator"><img src="https://raw.githubusercontent.com/usmanmahfooz/claude-3d-animator/main/docs/banner.jpg" alt="Claude 3D Animator: code-driven C++ 3D animation without Blender" width="100%"></a></td>
     <td valign="top">
       <strong><a href="https://github.com/usmanmahfooz/claude-3d-animator">01 · Claude 3D Animator</a></strong><br>
-      Create 3D films, Shorts and motion graphics in plain C++ with Claude. Includes 30 animation styles, procedural rendering, camera work and sound. No Blender or game engine required.<br><br>
+      Create 3D films, Shorts and motion graphics in plain C++ with Claude. Includes 30 built-in looks and a searchable catalog of 630 style recipes, with new animated previews added in batches. No Blender or game engine required.<br><br>
       <code>C++20</code> <code>FFmpeg</code> <code>Python</code> <code>Claude Skills</code><br><br>
-      <a href="https://github.com/usmanmahfooz/claude-3d-animator">View project &amp; demo</a> · <a href="https://github.com/usmanmahfooz/claude-3d-animator/raw/refs/heads/main/docs/claude-3d-animator-v0.1.0.zip">Download skill ZIP</a>
+      <a href="https://github.com/usmanmahfooz/claude-3d-animator">View project &amp; demo</a> · <a href="https://github.com/usmanmahfooz/claude-3d-animator#install-in-30-seconds">Install / download current skill</a> · <a href="https://github.com/usmanmahfooz/claude-3d-animator/tree/main/docs/animated-previews">Animated previews</a>
     </td>
   </tr>
   <tr>
